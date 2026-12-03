@@ -1,6 +1,7 @@
 # eichlerjunior
 
 **Mario Gilberto Eichler Junior** — criador do Manifesto do Fluxo e do Fork.
+Contato: eichlerjunior@gmail.com
 
 > Uma regra única para sistemas que não mentem: **tudo flui sozinho, tudo
 > recicla, tudo pesa na medida certa.**
